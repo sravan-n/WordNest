@@ -1,0 +1,10 @@
+<mat-form-field class="w-full max-w-2xl" appearance="outline">
+  <mat-label>Search for a Word...</mat-label>
+  <input
+    #wordInput
+    matInput
+    type="search"
+    placeholder="Search for a Word..."
+    (keydown.enter)="search(wordInput.value)"
+  />
+</mat-form-field>
